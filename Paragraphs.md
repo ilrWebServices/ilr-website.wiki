@@ -32,7 +32,7 @@ When naming fields used in paragraphs, it would be good to keep them as generic 
 #### Bundles
 On the other hand, names for paragraph bundles themselves should be functional and as semantic as possible; e.g., _basic-paragraph_, _single-image_, _single-image-with-caption_, _diptych-with-caption_, _typographic-promo_, _block-reference_, etc.
 
-Even though we may reuse a generically named field (such as wysiwyg-text) in many different bundles, it's contributor-visible label can be tailored on a bundle-by-bundle basis.
+Even though we may reuse a generically named field (such as wysiwyg-text) in many different bundles, it's contributor-visible label can be tailored on a bundle-by-bundle basis; e.g., image reuse of the field _text_, with various labels such as "Video title", "Image caption", "Button text", etc.
 
 #### Paragraph fields
 Paragraph fields added to entity definitions such as content types and entity forms should be named to reflect their role within those entities. For example, in a content type named _Experience Report_, there might be a paragraph field named _Story_ or _Report_. 
