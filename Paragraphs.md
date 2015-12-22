@@ -51,4 +51,4 @@ Any developer that wants to pull this work down to their local development envir
 * Do your work.
 * When ready, push new commits to Github - they will be further pushed to featuretest.
 
-Do not rebase the Paragraphs branch! This will cause numerous problems the next time you push. 
+Do not rebase the _paragraphs_ branch! This will cause numerous problems the next time you push. 
