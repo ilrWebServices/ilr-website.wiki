@@ -27,7 +27,7 @@ Note: Paragraph bundles are not fields. They are a new type of object created by
 There is no need to adopt a naming convention that explicitly marks fields in paragraph bundles as paragraph fields. (e.g., there's no need to name the basic WYSIWYG text block many of our bundles will use as something like para_wysiwyg). This would just create confusion since it is our intention to share fields between paragraphs and non-paragraphs uses.
 
 #### Bundle fields
-When naming fields used in paragraphs, it will be good to keep them as generic as possible, since they are the non-semantic building blocks of all components: e.g., good names might be purely type driven, like _text_, _wysiwyg-text_, _an-image_, _a-video_, _a-url_, _a-block-reference_, etc. 
+When naming fields used in paragraphs, it would be good to keep them as generic as possible, since they are the non-semantic building blocks of all components: e.g., good names might be purely type driven, like _text_, _wysiwyg-text_, _an-image_, _a-video_, _a-url_, _a-block-reference_, etc. 
 
 #### Bundles
 On the other hand, names for paragraph bundles themselves should be functional and as semantic as possible; e.g., _basic-paragraph_, _single-image_, _single-image-with-caption_, _diptych-with-caption_, _typographic-promo_, _block-reference_, etc.
