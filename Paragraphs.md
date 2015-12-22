@@ -37,7 +37,7 @@ Even though we may reuse a generically named field (such as _text_) in many diff
 #### Paragraph fields
 Paragraph fields added to entity definitions such as content types and entity forms should be named to reflect their role within those entities. For example, in a content type named _Experience Report_, there might be a paragraph field named _Story_ or _Report_. 
 
-As a contributor adds paragraphs to this field based on bundle types, the labels on the fields contained within those paragraphs will display as defined in the bundles. It is not possible to over-ride these labels on a paragraph-field-by-paragraph-field basis, so it's important to choose names that make perfect general sense within the bundle and make no assumptions about where the bundle might be used and for what more specific purpose.
+As a contributor adds paragraphs to this field based on bundle types, the labels on the fields contained within those paragraphs will display as defined in the bundles. It is not possible to over-ride these labels at the paragraph fieldlevel or the content type level, so it's important to choose names that make perfect general sense within the bundle and make no assumptions about where the bundle might be used and for what more specific purpose.
 
 ## Workflow as of 12/21/2015
 We've created a branch named Paragraphs to use as a platform to build out our first paragraph bundles and content types that use them. This branch is accessible at http://branch-paragraphs.ilr.featuretest.org/
