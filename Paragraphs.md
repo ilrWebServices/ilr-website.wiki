@@ -1,4 +1,5 @@
-# Notes for ILR's use of the Paragraphs module to provide flexible web components to page builders and authors
+# Paragraphs Module
+Notes for ILR's use of the Paragraphs Module to provide flexible web components to page builders and authors
 ## Introduction
 The main project page is at https://www.drupal.org/project/paragraphs
 
