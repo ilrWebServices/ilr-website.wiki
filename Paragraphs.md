@@ -45,5 +45,10 @@ We've created a branch named Paragraphs to use as a platform to build out our fi
 Anyone can use the Drupal GUI on that branch to create content types, paragraph bundles, and paragraph fields. 
 
 Any developer that wants to pull this work down to their local development environment to work on styles or functionality, or to featurize the newly created assets, can do so as follows:
-Pull and/or checkout the paragraphs branch.
-From the root of the repository, run 
+
+* Checkout the paragraphs branch and pull the latest changes.
+* From the root of the repository, run `sync-featuretest feature-paragraphs` to pull down the database from featuretest so that you will have the latest GUI-based work on content types, paragraph bundles, and fields.
+* Do your work.
+* When ready, push new commits to Github - they will be further pushed to featuretest.
+
+Do not rebase the Paragraphs branch! This will cause numerous problems the next time you push. 
