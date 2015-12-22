@@ -16,4 +16,25 @@ These chunks of content are meant as single instances that are added to pages an
 Paragraphs lets us give contributors flexibility in how they build a page. For any paragraph field, it's possible to limit what paragraph bundle types are allowed. This lets us still manage where certain web components can be added to support specific content strategies and avoid chaos and sprawl.
 
 ## Creating paragraph fields and paragraph bundles
-We are already using the 
+### Managing field definitions with the Features module 
+ILR uses the Features module to manage the definition and configuration of content types, fields, and settings. At the same time, we encourage field reuse to keep the total number of fields in our site to a minimum. Since different features use shared fields, managing those fields in individual features would create unwanted dependencies between those features. To solve this problem, we have a single feature whose sole purpose is to manage all fields - both their definitions (field bases) and their uses (field instances). This feature is called field_bases.
+
+Our use of Paragraphs will generate a significant number of fields, or reuse of existing ones. To manage these, should follow the same process we have been using. New fields created in our use of paragraphs should be added to the field_bases feature as they are created and any deployments of new paragraph fields or bundles will require that the field_bases feature be reverted on production as part of the deployment.
+
+Note: Paragraph bundles are not fields. They are a new type of object created by the Paragraphs module and have their own table in the database. They are manageable with the Features module, but not as part of the field_bases module.
+
+### Naming conventions
+There is no need to adopt a naming convention that explicitly marks fields in paragraph bundles as paragraph fields. (e.g., there's no need to name the basic WYSIWYG text block many of our bundles will use as something like para_wysiwyg). This would just create confusion since it is our intention to share fields between paragraphs and non-paragraphs uses.
+
+#### Bundle fields
+When naming fields used in paragraphs, it will be good to keep them as generic as possible, since they are the non-semantic building blocks of all components: e.g., good names might be purely type driven, like _text_, _wysiwyg-text_, _an-image_, _a-video_, _a-url_, _a-block-reference_, etc. 
+
+#### Bundles
+On the other hand, names for paragraph bundles themselves should be functional and as semantic as possible; e.g., _basic-paragraph_, _single-image_, _single-image-with-caption_, _diptych-with-caption_, _typographic-promo_, _block-reference_, etc.
+
+Even though we may reuse a generically named field (such as wysiwyg-text) in many different bundles, it's contributor-visible label can be tailored on a bundle-by-bundle basis.
+
+#### Paragraph fields
+Paragraph fields added to entity definitions such as content types and entity forms should be named to reflect their role within those entities. For example, in a content type named _Experience Report_, there might be a paragraph field named _Story_ or _Report_. As the contributor adds paragraphs to this field based on bundle types, the labels on the fields contained within those bundles will display as defined in the bundles. It is not possible to over-ride these labels on a paragraph field by paragraph field basis, so it's important to choose names that make perfect general sense within the bundle and make no assumptions about where the bundle might be used and for what more specific purpose.
+
+
