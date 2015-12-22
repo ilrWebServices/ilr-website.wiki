@@ -40,7 +40,7 @@ Paragraph fields added to entity definitions such as content types and entity fo
 As a contributor adds paragraphs to this field based on bundle types, the labels on the fields contained within those paragraphs will display as defined in the bundles. It is not possible to over-ride these labels at the paragraph field level or the content type level, so it's important to choose names that make perfect general sense within the bundle and make no assumptions about where the bundle might be used and for what more specific purpose.
 
 ## Workflow as of 12/21/2015
-We've created a branch named Paragraphs to use as a platform to build out our first paragraph bundles and content types that use them. This branch is accessible at http://branch-paragraphs.ilr.featuretest.org/
+We've created a branch named _paragraphs_ to use as a platform to build out our first paragraph bundles and content types that use them. This branch is accessible at http://branch-paragraphs.ilr.featuretest.org/
 
 Anyone can use the Drupal GUI on that branch to create content types, paragraph bundles, and paragraph fields. 
 
