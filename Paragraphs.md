@@ -21,7 +21,7 @@ ILR uses the Features module to manage the definition and configuration of conte
 
 Our use of Paragraphs will generate a significant number of fields, or reuse of existing ones. To manage these, we should follow the same process we have been using. New fields created in our use of paragraphs should be added to the field_bases feature as they are created and any deployments of new paragraph fields or bundles will require that the field_bases feature be reverted on production as part of the deployment.
 
-Note: Paragraph bundles are not fields. They are a new type of object created by the Paragraphs module and have their own table in the database. They are manageable with the Features module, but not as part of the field_bases module.
+Note: Paragraph bundles are not fields. They are a new type of object created by the Paragraphs module and have their own table in the database. We will manage them with the Features module, but should not do so by adding them to the field_bases feature.
 
 ### Naming conventions
 There is no need to adopt a naming convention that explicitly marks fields in paragraph bundles as paragraph fields. (e.g., there's no need to name the basic WYSIWYG text block many of our bundles will use as something like para_wysiwyg). This would just create confusion since it is our intention to share fields between paragraphs and non-paragraphs uses.
