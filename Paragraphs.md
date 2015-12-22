@@ -3,7 +3,7 @@ Notes for ILR's use of the Paragraphs Module to provide flexible web components 
 ## Introduction
 The main project page is at https://www.drupal.org/project/paragraphs
 
-Once installed, the Paragraphs module allows us to use a new type of field (the _paragraph_ type) that can contain one or more _paragraphs_, which are instances of one or more fields grouped together to make up a structured chunk of content. _Paragraph bundles_ define the structure of these field groupings. 
+Once installed, the Paragraphs module allows us to use a new type of field (the _paragraph_ type) that can contain one or more _paragraphs_, which are instances of one or more fields grouped together to make up a structured chunk of content. _Paragraph bundles_ define the structure of these _paragraphs_. 
 
 It might help to think of these terms like this: paragraph bundles are to paragraphs as content types are to nodes, and, just as you can add many nodes to a site, you can add many paragraphs to a field of type paragraph.
 
