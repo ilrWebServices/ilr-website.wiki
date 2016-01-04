@@ -17,11 +17,11 @@ Paragraphs lets us give contributors flexibility in how they build a page. For a
 
 ## Creating paragraph fields and paragraph bundles
 ### Managing field definitions with the Features module 
-ILR uses the Features module to manage the definition and configuration of content types, fields, and settings. At the same time, we encourage field reuse to keep the total number of fields in our site to a minimum. Since different features use shared fields, managing those fields in individual features would create unwanted dependencies between those features. To solve this problem, we have a single feature whose sole purpose is to manage all fields - both their definitions (field bases) and their uses (field instances). This feature is called ilr_field_bases.
+ILR uses the Features module to manage the definition and configuration of content types, fields, and settings. At the same time, we encourage field reuse to keep the total number of fields in our site to a minimum. Since different features use shared fields, managing those fields in individual features would create unwanted dependencies between those features. To solve this problem, we have a single feature whose sole purpose is to manage all field definitions (though not their instances). This feature is called ilr_field_bases.
 
 Our use of Paragraphs will generate a significant number of fields, or reuse of existing ones. To manage these, we should follow the same process we have been using. New fields created in our use of paragraphs should be added to the ilr_field_bases feature as they are created and any deployments of new paragraph fields or bundles will require that the ilr_field_bases feature be reverted on production as part of the deployment.
 
-Note: Paragraph bundles are not fields. They are a new type of object created by the Paragraphs module and have their own table in the database. We will manage them with the Features module, but should not do so by adding them to the ilr_field_bases feature.
+Note: Paragraph bundles are not fields. They are Drupal entities created by the Paragraphs module and have their own table in the database. We will manage them with the Features module, but should not do so by adding them to the ilr_field_bases feature.
 
 ### Naming conventions
 There is no need to adopt a naming convention that explicitly marks fields in paragraph bundles as paragraph fields. (e.g., there's no need to name the basic WYSIWYG text block many of our bundles will use as something like para_wysiwyg). This would just create confusion since it is our intention to share fields between paragraphs and non-paragraphs uses.
@@ -47,8 +47,8 @@ Anyone can use the Drupal GUI on that branch to create content types, paragraph 
 Any developer that wants to pull this work down to their local development environment to work on styles or functionality, or to featurize the newly created assets, can do so as follows:
 
 * Checkout the paragraphs branch and pull the latest changes.
-* From the root of the repository, run `sync-featuretest feature-paragraphs` to pull down the database from featuretest so that you will have the latest GUI-based work on content types, paragraph bundles, and fields.
+* From Drupal's root folder (/docroot), run `../bin/sync-featuretest -e branch-paragraphs` to pull down the database from featuretest so that you will have the latest GUI-based work on content types, paragraph bundles, and fields.
 * Do your work.
 * When ready, push new commits to Github - they will be further pushed to featuretest.
 
-Do not rebase the _paragraphs_ branch! This will cause numerous problems the next time you push. 
+**Do not rebase the _paragraphs_ branch!** This will cause numerous problems the next time you push. If there are updates that we want to integrate from the master branch, it should be merged into the paragraphs branch rather than rebased.
