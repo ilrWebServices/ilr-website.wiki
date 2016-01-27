@@ -1,11 +1,11 @@
-Who's here
+Who's here  
    Nathan, Tim, John, David, Caroline; Aaron on the phone
 
-Purpose of the meeting
-   John: wants to know what we're doing so he can do the styles
+Purpose of the meeting  
+   John: wants to know what we're doing so he can do the styles  
    Tim: determine a naming strategy for paragraphs
 
-The above isn't what we discussed.
+The above isn't what we ended up talking about.
 
 Discussion: What is the difference btwn text with image, image with caption, and any others.
 
