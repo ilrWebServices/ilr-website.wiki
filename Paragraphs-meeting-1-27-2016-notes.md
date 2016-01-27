@@ -29,11 +29,11 @@ What can we do to prevent media being added to the wysiwyg text field?  User edu
 
 David:  Don't let design and layout drive content; do it vice versa. This is what John has already been doing.
 
-Consider a page like this which embeds photos of the fellows.
-https://www.ilr.cornell.edu/worker-institute/about/fellows
-We should really provide a non-wysiwyg way for Prerna to create content like this.
-John: Keep pages like this consistent, we should have just one way for how we present lists of people with photos.
-Then there's this:
+Consider a page like this which embeds photos of the fellows:  
+https://www.ilr.cornell.edu/worker-institute/about/fellows  
+We should really provide a non-wysiwyg way for Prerna to create content like this.  
+John: Keep pages like this consistent, we should have just one way for how we present lists of people with photos.  
+Then there's this:  
 https://www.ilr.cornell.edu/labor-dynamics-institute/people/postdoctoral-fellows-and-visitors
 
 Conversation btwn David and John about what the ILR people at the top want from our site - contemporary vs. traditional.  David assures us that except for some older faculty, contemporary is what's wanted.  John suggests ways to introduce color as a way to break up content on pages, use as accent, etc, but would need to be applied across the whole site.
@@ -48,8 +48,8 @@ Some technical discussion between John and Aaron.
 
 Aaron had to leave at 3:15.
 
-Near future: 
-   exactly what bundles do we need
-   naming conventions
+Near future:  
+   exactly what bundles do we need  
+   naming conventions  
 
 Adjourned at 3:30
