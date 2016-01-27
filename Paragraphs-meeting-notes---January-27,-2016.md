@@ -1,3 +1,6 @@
+Paragraphs / design meeting  
+January 27, 2016 2:00 - 3:30
+
 Who's here  
    Nathan, Tim, John, David, Caroline; Aaron on the phone
 
