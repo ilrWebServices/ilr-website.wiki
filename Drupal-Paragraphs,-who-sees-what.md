@@ -8,5 +8,6 @@ Paragraph Bundle: We create these, e.g. one paragraph bundle would just be for a
 
 Field(s) within a bundle: We add these to the paragraph bundle when we create it.
 
-As an example, see our paragraphs site on featuretest:  http://branch-paragraphs.ilr.featuretest.org/  
+As an example, see our paragraphs site on featuretest:  
+http://branch-paragraphs.ilr.featuretest.org/  
 Under structure, you'll see the content type "experience report" and some paragraph bundles.
