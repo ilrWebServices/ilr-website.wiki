@@ -8,6 +8,15 @@ Purpose of the meeting
    John: wants to know what we're doing so he can do the styles  
    Tim: determine a naming strategy for paragraphs
 
+***
+
+Update January 28, 2016:  
+During scrum we agreed that we will drop "text with image" and instead have a par. bundle that just contains an image. We talked a little bit about bundles that could hold "image with callout (including a callout that's a quote)", "just callout", and asides in general. For now, we won't create any of these three, but will think about the best approach, and create something when it's actually needed. It might be needed for experience reports if there's a callout of some sort, but no image to go with it.
+
+***
+
+Back to the original meeting notes
+
 The above isn't what we ended up talking about.
 
 Discussion: What is the difference btwn text with image, image with caption, and any others.
