@@ -6,8 +6,9 @@ Field of type "paragraphs" in the content type - we add it to the content type; 
 
 Paragraph Bundle: We create these, e.g. one paragraph bundle would just be for a section of text, and another would be for an image.  Still need to decide what bundles we need.  Styles can be applied to a bundle.
 
-Field(s) within a bundle: We add these to the paragraph bundle when we create it.
+Field(s) within a bundle: We add these to the paragraph bundle when we create it. It's likely that you'll want to hide the label for each field, so these labels don't show up on the pages, e.g. on the experience reports themselves. Hide them under "manage display".
 
 As an example, see our paragraphs site on featuretest:  
 http://branch-paragraphs.ilr.featuretest.org/  
 Under structure, you'll see the content type "experience report" and some paragraph bundles.
+Under content you can see some experience reports.
